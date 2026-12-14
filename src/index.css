@@ -1,0 +1,57 @@
+:root {
+  --primary: #1d6fe0;
+  --primary-dark: #1559b8;
+  --primary-soft: #eaf2fd;
+  --primary-soft-hover: #dce9fb;
+  --primary-border: #bcd6f7;
+  --primary-ring: rgba(29, 111, 224, 0.18);
+
+  --error: #d63642;
+  --error-ring: rgba(214, 54, 66, 0.15);
+
+  --heading: #12253c;
+  --text: #46586e;
+  --muted: #6b7c93;
+  --bg: #f2f7fd;
+  --card-bg: #ffffff;
+  --input-bg: #ffffff;
+  --border: #e3ebf5;
+  --border-strong: #c3d3e8;
+
+  --shadow: 0 10px 30px rgba(18, 37, 60, 0.08);
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  font: 16px/150% var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 120%;
+}
+
+p {
+  margin: 0;
+}
+
+input[type='number']::-webkit-outer-spin-button,
+input[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type='number'] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
