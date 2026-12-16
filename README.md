@@ -104,3 +104,20 @@ Screenshots of the application:
 > ```markdown
 > ![Calculator Form](screenshots/calculator-form.png)
 > ```
+## Testing Summary
+
+- Empty Field Validation – Passed
+- Invalid Input Validation – Passed
+- Zero and Negative Value Validation – Passed
+- Successful EMI Calculation – Passed
+- Reset Functionality – Passed
+- Mobile Responsiveness – Passed
+
+## Live Application
+
+https://loan-emi-calculator-puce.vercel.app/
+
+## Author
+
+Created as a Software Development and QA Testing Project.
+
