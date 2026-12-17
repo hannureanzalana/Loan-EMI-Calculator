@@ -90,20 +90,14 @@ If any input is invalid, a clear error message appears beneath that field and no
 
 ## Project Screenshots
 
-Screenshots of the application:
+### 1. Calculator Form
+![Calculator Form](Screenshot_2026-12-16-13-20-22-903_com.android.chrome.jpg)
 
-| View | Description |
-|---|---|
-| Calculator form | Loan Amount, Interest Rate, and Tenure inputs with Calculate and Reset buttons |
-| Validation errors | Red error messages shown beneath invalid fields |
-| Results panel | Monthly EMI highlighted, with Total Interest and Total Payment below |
-| Mobile view | Stacked layout on small screens |
+### 2. Validation Errors
+![Validation Errors](Screenshot_2026-12-16-13-23-05-048_com.android.chrome.jpg)
 
-> To add actual screenshots: run the project, capture the views above, save the images in a `screenshots/` folder, and reference them here, for example:
->
-> ```markdown
-> ![Calculator Form](screenshots/calculator-form.png)
-> ```
+### 3. Calculator Input
+![Calculator Input](Screenshot_2026-12-16-13-29-03-243_com.android.chrome.jpg)
 ## Testing Summary
 
 - Empty Field Validation – Passed
