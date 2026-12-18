@@ -88,15 +88,11 @@ npm run build
 
 If any input is invalid, a clear error message appears beneath that field and no results are displayed until it is corrected.
 
-## Project Screenshots
-
-### 1. Calculator Form
+## Project Screenshot 
 ![Calculator Form](Screenshot_2026-12-16-13-20-22-903_com.android.chrome.jpg)
 
-### 2. Validation Errors
 ![Validation Errors](Screenshot_2026-12-16-13-23-05-048_com.android.chrome.jpg)
 
-### 3. Calculator Input
 ![Calculator Input](Screenshot_2026-12-16-13-29-03-243_com.android.chrome.jpg)
 ## Testing Summary
 
